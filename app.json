@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Smart Student Companion",
+    "slug": "smart-student-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F172A",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.student.companion"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A"
+      },
+      "package": "com.student.companion"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "newArchEnabled": false,
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
